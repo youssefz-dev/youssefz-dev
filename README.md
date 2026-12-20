@@ -87,18 +87,6 @@ Application security · Linux · Networking · Systems · DevOps
 - Linux internals and low-level programming
 - DevSecOps and infrastructure automation
 
-### `05 / OUTSIDE THE TERMINAL`
-
-Drawn to stories with atmosphere and weight — cinema, manga, and anime. The visual language here takes cues from ink-heavy manga, stark composition, and restrained color, while keeping the profile focused on engineering.
-
-### `06 / LET'S CONNECT`
-
-Open to connecting about software engineering, cybersecurity, and interesting technical projects.
-
-- **LinkedIn:** [Add your LinkedIn profile](LINKEDIN_URL)
-- **Email:** [YOUR_EMAIL](mailto:YOUR_EMAIL)
-- **GitHub:** [@youssefz-dev](https://github.com/youssefz-dev)
-
 <p align="center">
   <sub>“In a world of chaos, I choose to build.”</sub><br />
   <sub>© Youssef · Build. Secure. Explore.</sub>
