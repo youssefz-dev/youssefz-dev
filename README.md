@@ -15,12 +15,6 @@
   Build with intent. Understand the system. Secure what matters.
 </p>
 
-<p align="center">
-  <a href="https://github.com/youssefz-dev">GitHub</a>
-  · <a href="LINKEDIN_URL">LinkedIn</a>
-  · <a href="mailto:YOUR_EMAIL">Email</a>
-</p>
-
 ---
 
 ### `01 / WHOAMI`
