@@ -80,8 +80,3 @@ Application security · Linux · Networking · Systems · DevOps
 - Network and system security
 - Linux internals and low-level programming
 - DevSecOps and infrastructure automation
-
-<p align="center">
-  <sub>“In a world of chaos, I choose to build.”</sub><br />
-  <sub>© Youssef · Build. Secure. Explore.</sub>
-</p>
